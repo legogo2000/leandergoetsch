@@ -82,7 +82,7 @@ main { flex: 1; }
 
 .lede {
   max-width: 22ch;
-  margin: clamp(32px, 6vh, 72px) 0 clamp(64px, 14vh, 180px) auto;
+  margin: clamp(28px, 5vh, 56px) 0 clamp(48px, 9vh, 112px);
   font-size: clamp(1.25rem, 2.2vw, 2rem);
   font-weight: 600;
   line-height: 1.15;
@@ -101,7 +101,7 @@ main { flex: 1; }
 }
 
 .item h2 {
-  font-size: clamp(3.25rem, 12vw, 14rem);
+  font-size: clamp(2.5rem, 12vw, 14rem);
   font-weight: 800;
   line-height: .9;
   letter-spacing: -.055em;
@@ -126,13 +126,8 @@ main { flex: 1; }
 footer.bar { margin-top: clamp(64px, 12vh, 160px); }
 
 @keyframes rise {
-  from { opacity: 0; transform: translateY(.25em); }
+  from { transform: translateY(.18em); }
   to   { opacity: 1; transform: none; }
-}
-
-@media (max-width: 720px) {
-  .bar-mid { display: none; }
-  .lede { margin-left: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
