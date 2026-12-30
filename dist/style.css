@@ -132,6 +132,18 @@ main { flex: 1; }
   display: block;
 }
 
+.music {
+  grid-template-columns: auto minmax(0, 440px);
+  justify-content: space-between;
+  column-gap: 32px;
+}
+.music .player { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin-top: 0; }
+
+@media (max-width: 900px) {
+  .music { grid-template-columns: 1fr; }
+  .music .player { grid-column: auto; grid-row: auto; }
+}
+
 footer.bar { margin-top: clamp(64px, 12vh, 160px); }
 
 @keyframes rise {
