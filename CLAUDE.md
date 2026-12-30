@@ -18,4 +18,5 @@ Pushing to `main` = going live.
 - Keep it minimal and clean: plain HTML/CSS, no frameworks, no bundlers, no external fonts or trackers.
 - Relative paths only.
 - Optimize images before adding them to `dist/`.
+- After every change to `style.css`, bump the `?v=` value on its `<link>` in `index.html` (Cloudflare caches CSS for hours).
 - Show the user the change and confirm before pushing, since a push goes live.
