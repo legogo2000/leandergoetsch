@@ -55,6 +55,7 @@ i { font-style: normal; display: inline-block; transition: transform .3s ease; }
   letter-spacing: .04em;
 }
 .bar a:hover { color: var(--accent); }
+header.bar { justify-content: flex-end; }
 
 /* Hero */
 main { flex: 1; }
