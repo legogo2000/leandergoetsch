@@ -25,7 +25,7 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
 
 body {
   min-height: 100vh;
@@ -94,17 +94,14 @@ main { flex: 1; }
 
 .item {
   display: grid;
-  grid-template-columns: 4.5rem 1fr auto;
-  align-items: baseline;
-  gap: 16px;
-  padding: clamp(16px, 2.4vw, 32px) 0;
+  grid-template-columns: 1fr;
+  gap: clamp(12px, 1.6vw, 24px);
+  padding: clamp(20px, 3vw, 44px) 0;
   border-bottom: 2px solid var(--ink);
 }
 
-.no { font-size: .875rem; font-weight: 600; color: var(--soft); }
-
 .item h2 {
-  font-size: clamp(3rem, 8.6vw, 10rem);
+  font-size: clamp(3.25rem, 12vw, 14rem);
   font-weight: 800;
   line-height: .9;
   letter-spacing: -.055em;
@@ -115,10 +112,12 @@ main { flex: 1; }
 
 .links {
   list-style: none;
-  text-align: right;
-  font-size: clamp(.9375rem, 1.1vw, 1.125rem);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25em 2em;
+  font-size: clamp(1.0625rem, 1.5vw, 1.5rem);
   font-weight: 600;
-  line-height: 1.6;
+  line-height: 1.5;
 }
 .links a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .3s, color .3s; }
 .links a:hover { color: var(--accent); background-size: 100% 1.5px; }
@@ -133,8 +132,6 @@ footer.bar { margin-top: clamp(64px, 12vh, 160px); }
 
 @media (max-width: 720px) {
   .bar-mid { display: none; }
-  .item { grid-template-columns: 1fr; gap: 8px; }
-  .links { text-align: left; }
   .lede { margin-left: 0; }
 }
 
