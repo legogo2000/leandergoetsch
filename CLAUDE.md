@@ -15,7 +15,7 @@ Pushing to `main` = going live.
 
 ## Rules
 
-- Keep it minimal and clean: plain HTML/CSS, no frameworks, no bundlers, no external fonts or trackers.
+- Keep it minimal and clean: plain HTML/CSS, no frameworks, no bundlers, no external fonts or trackers (exception: the SoundCloud player in the Music section, requested by the owner).
 - Relative paths only.
 - Optimize images before adding them to `dist/`.
 - After every change to `style.css`, bump the `?v=` value on its `<link>` in `index.html` (Cloudflare caches CSS for hours).
