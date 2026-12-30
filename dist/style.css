@@ -61,14 +61,25 @@ main { flex: 1; }
 
 .hero {
   margin-top: clamp(40px, 10vh, 140px);
-  font-size: clamp(4rem, 17.5vw, 20rem);
+  font-size: clamp(4rem, 16.5vw, 19rem);
   font-weight: 800;
   line-height: .82;
   letter-spacing: -.065em;
   text-transform: uppercase;
 }
 .line { display: block; animation: rise .9s cubic-bezier(.2, .7, .1, 1) both; }
-.indent { padding-left: 12vw; animation-delay: .08s; }
+.indent { animation-delay: .08s; }
+.portrait {
+  width: .8em;
+  height: .8em;
+  margin: 0 .12em 0 0;
+  border-radius: 50%;
+  object-fit: cover;
+  vertical-align: -.02em;
+  transition: transform .6s cubic-bezier(.2, .7, .1, 1);
+}
+.portrait:hover { transform: rotate(-8deg) scale(1.04); }
+
 .lede {
   max-width: 22ch;
   margin: clamp(32px, 6vh, 72px) 0 clamp(64px, 14vh, 180px) auto;
